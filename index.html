@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BumbleTech Store</title>
+  <meta name="description" content="BumbleTech: tienda tecnológica futurista inspirada en Bumblebee, con páginas conectadas para explorar innovación, productos y confianza.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home" data-whatsapp="5210000000000">
+  <canvas class="particles" id="particlesCanvas" aria-hidden="true"></canvas>
+  <div class="page-glow page-glow-1"></div>
+  <div class="page-glow page-glow-2"></div>
+
+  <div class="promo-bar">
+    <div class="container promo-bar-content">
+      <span>Envíos rápidos</span>
+      <span>Productos originales</span>
+      <span>Garantía premium</span>
+      <span>Soporte especializado</span>
+    </div>
+  </div>
+
+  <header class="navbar" id="top">
+    <div class="container nav-content">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">BT</span>
+        <span class="brand-text">BumbleTech</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú">
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="elegirnos.html">Elegirnos</a>
+        <a href="categorias.html">Categorías</a>
+        <a href="productos.html">Productos</a>
+        <a href="confianza.html">Confianza</a>
+        <a href="contacto.html">Contacto</a>
+        <button class="cart-toggle" id="cartToggle" aria-label="Abrir carrito">
+          <span>Carrito</span>
+          <strong class="cart-count" data-cart-count>0</strong>
+        </button>
+        <button class="theme-toggle" id="themeToggle" aria-label="Cambiar tema">
+          <span class="theme-toggle-track">
+            <span class="theme-toggle-thumb"></span>
+          </span>
+          <span class="theme-label">Modo oscuro</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section section-shell" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="logo-slot glass">
+            <img src="assets/logo.png" alt="Logo oficial de BumbleTech">
+          </div>
+          <span class="eyebrow">FUTURE TECH | BUMBLEBEE INSPIRED</span>
+          <h1>Potencia, Velocidad y Tecnología del Futuro</h1>
+          <p class="hero-text">
+            En BumbleTech encontrarás smartphones, laptops, accesorios y dispositivos gaming con diseño moderno, alto rendimiento y energía inspirada en la innovación de Bumblebee.
+          </p>
+
+          <div class="hero-actions">
+            <a href="productos.html" class="btn btn-primary">Explorar Productos</a>
+            <a href="ofertas.html" class="btn btn-secondary">Ver Ofertas</a>
+          </div>
+
+          <div class="hero-shop-chips">
+            <span>iPhones</span>
+            <span>Laptops</span>
+            <span>Gaming</span>
+            <span>Accesorios</span>
+          </div>
+
+          <div class="hero-metrics">
+            <article class="metric-card glass reveal">
+              <strong>500+</strong>
+              <span>Productos</span>
+            </article>
+            <article class="metric-card glass reveal">
+              <strong>10K</strong>
+              <span>Clientes satisfechos</span>
+            </article>
+            <article class="metric-card glass reveal">
+              <strong>Premium</strong>
+              <span>Garantía premium</span>
+            </article>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="visual-stack">
+            <div class="image-frame glass">
+              <img src="assets/hero-tech.svg" alt="Ilustración tecnológica futurista de BumbleTech">
+            </div>
+            <div class="dashboard-card glass">
+              <div class="dashboard-top">
+                <span class="status-dot"></span>
+                <span>Centro de control BumbleTech</span>
+              </div>
+
+              <div class="dashboard-screen">
+                <div class="screen-sidebar">
+                  <span class="sidebar-chip active">Smartphones</span>
+                  <span class="sidebar-chip">Gaming</span>
+                  <span class="sidebar-chip">Accesorios</span>
+                </div>
+                <div class="screen-content">
+                  <div class="chart-card">
+                    <span class="mini-label">Movimiento de ventas</span>
+                    <div class="bars">
+                      <span style="height: 76%"></span>
+                      <span style="height: 92%"></span>
+                      <span style="height: 68%"></span>
+                      <span style="height: 98%"></span>
+                    </div>
+                  </div>
+                  <div class="screen-panels">
+                    <div class="panel panel-primary">
+                      <span>Pedidos en tiempo real</span>
+                      <strong>Actividad constante en la tienda</strong>
+                    </div>
+                    <div class="panel">
+                      <span>Productos más vendidos</span>
+                      <strong>Top devices con alta demanda</strong>
+                    </div>
+                    <div class="panel">
+                      <span>Entrega rápida y segura</span>
+                      <strong>Logística premium de confianza</strong>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-shell">
+      <div class="container">
+        <div class="store-strip reveal">
+          <article class="store-strip-card glass">
+            <span class="store-strip-label">Destacado</span>
+            <h3>Smartphones premium</h3>
+            <p>Modelos listos para exhibir con fotografía, precio y beneficios.</p>
+          </article>
+          <article class="store-strip-card glass">
+            <span class="store-strip-label">Nuevo</span>
+            <h3>Setup gaming</h3>
+            <p>Espacios listos para periféricos, consolas y bundles comerciales.</p>
+          </article>
+          <article class="store-strip-card glass">
+            <span class="store-strip-label">Top seller</span>
+            <h3>Wearables y audio</h3>
+            <p>Tarjetas listas para productos aspiracionales y venta rápida.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-shell">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-tag">Mapa del sitio</span>
+          <h2>Explora cada sección en su propia página</h2>
+          <p>Ahora BumbleTech funciona como un sitio conectado: cada bloque principal tiene su propia vista, manteniendo la misma identidad futurista y una navegación clara entre páginas.</p>
+        </div>
+
+        <div class="section-image-full reveal">
+          <div class="image-frame glass logo-frame-small">
+            <img src="assets/logo.png" alt="Logo oficial de la tienda BumbleTech">
+          </div>
+        </div>
+
+        <div class="card-grid page-links-grid">
+          <a class="page-link-card glass reveal" href="elegirnos.html"><strong>¿Por qué elegir BumbleTech?</strong><span>Confianza, respaldo y propuesta de valor.</span></a>
+          <a class="page-link-card glass reveal" href="mision.html"><strong>Nuestra misión</strong><span>Visión, energía e innovación de marca.</span></a>
+          <a class="page-link-card glass reveal" href="categorias.html"><strong>Nuestras categorías</strong><span>Smartphones, laptops, accesorios y gaming.</span></a>
+          <a class="page-link-card glass reveal" href="funciona.html"><strong>Compra fácil y rápida</strong><span>Proceso de compra en cuatro pasos.</span></a>
+          <a class="page-link-card glass reveal" href="ofertas.html"><strong>Ofertas y beneficios</strong><span>Razones para comprar con confianza.</span></a>
+          <a class="page-link-card glass reveal" href="productos.html"><strong>Productos más vendidos</strong><span>Carrusel premium de dispositivos top.</span></a>
+          <a class="page-link-card glass reveal" href="confianza.html"><strong>Confianza</strong><span>Garantía, soporte y atención profesional.</span></a>
+          <a class="page-link-card glass reveal" href="experiencia.html"><strong>Nuestra experiencia</strong><span>Calidad, rendimiento, diseño y atención.</span></a>
+          <a class="page-link-card glass reveal" href="contacto.html"><strong>Cierre de marca</strong><span>Tecnología que impulsa tu futuro.</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+    <div class="cart-header">
+      <div>
+        <span class="section-tag">Tu carrito</span>
+        <h2>Pedido rápido</h2>
+      </div>
+      <button class="cart-close" id="cartClose" aria-label="Cerrar carrito">×</button>
+    </div>
+    <div class="cart-body" id="cartItems"></div>
+    <div class="cart-footer">
+      <div class="cart-total-row">
+        <span>Total estimado</span>
+        <strong id="cartTotal">$0</strong>
+      </div>
+      <button class="btn btn-primary cart-action" id="whatsappCheckout">Ordenar por WhatsApp</button>
+      <button class="btn btn-secondary cart-action" id="clearCart">Vaciar carrito</button>
+      <p class="cart-note">Cambia el número de WhatsApp en el atributo `data-whatsapp` del `body` cuando ya tengan el definitivo.</p>
+    </div>
+  </aside>
+  <div class="cart-overlay" id="cartOverlay"></div>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <div>
+        <h3>BumbleTech Store</h3>
+        <p>Innovación, potencia y estilo en un solo lugar.</p>
+      </div>
+      <div class="footer-meta">
+        <span>Instagram</span>
+        <span>Facebook</span>
+        <span>TikTok</span>
+        <span>WhatsApp</span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Volver arriba">
+    <svg viewBox="0 0 24 24"><path d="M12 6l6 6-1.4 1.4-4.6-4.6v9.2h-2V8.8l-4.6 4.6L4 12l8-6z"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
